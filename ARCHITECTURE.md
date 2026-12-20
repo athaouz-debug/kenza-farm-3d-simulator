@@ -105,3 +105,11 @@ The optional browser tests need Playwright and installed Chrome. Each uses a tem
 | `node tests/browser.cjs views` and `node tests/browser.cjs inspect` | Roof, plan, photos, component focus and reprocessing |
 | `node tests/browser.cjs modules` | Relocated center, changed land, model reuse, independent lanes, sensor provider, port transfer and teardown |
 | `node tests/browser.cjs compare "/path/to/original/Kenza Farm.html"` | In-place upgrade of a temporary copy, care note and photo retention, opening layout, image comparison and paused WebGL workload |
+
+## Automatic backups on the configured Mac
+
+Kenza Farm Sync checks the original project directory once a minute while logged in and awake. It groups saves after 15 seconds of inactivity on changed files. It commits on main and pushes to the private athaouz-debug/kenza-farm-3d-simulator repository. It retries when offline and never force-pushes. If the remote branch changes independently, reconcile the histories before resuming. The helper waits during staging, merges and work on other branches.
+
+Tracked project files and common new source, documentation and asset formats in the root, assets, modules, core and tests are eligible. Add other intended files with a manual Git commit. Keep credentials, private records and unrelated files outside this directory. Browser records, local archives and dependencies are excluded. Run the build after source changes to update the standalone HTML.
+
+The per-user helper and its status.txt are in ~/Library/Application Support/KenzaFarmSync/. A file named paused in that folder pauses automatic backups until removed. The local helper, launch agent and repository-specific key stay on the Mac. Cloning this project does not install them.
