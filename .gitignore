@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+
+# Local distribution copies and backups
+/Kenza Farm/
+/Kenza Farm 2/
+/backups/
+/*.zip
+.env
+.env.*
+*.pem
+*.key
