@@ -108,7 +108,7 @@ The optional browser tests need Playwright and installed Chrome. Each uses a tem
 
 ## Automatic backups on the configured Mac
 
-Kenza Farm Sync checks the original project directory once a minute while logged in and awake. It groups saves after 15 seconds of inactivity on changed files. It commits on main and pushes to the private athaouz-debug/kenza-farm-3d-simulator repository. It retries when offline and never force-pushes. If the remote branch changes independently, reconcile the histories before resuming. The helper waits during staging, merges and work on other branches.
+Kenza Farm Sync checks the original project directory once a minute while logged in and awake. It groups saves after 15 seconds of inactivity on changed files. It commits on main and pushes to the public athaouz-debug/kenza-farm-3d-simulator repository. It retries when offline and never force-pushes. If the remote branch changes independently, reconcile the histories before resuming. The helper waits during staging, merges and work on other branches.
 
 Tracked project files and common new source, documentation and asset formats in the root, assets, modules, core and tests are eligible. Add other intended files with a manual Git commit. Keep credentials, private records and unrelated files outside this directory. Browser records, local archives and dependencies are excluded. Run the build after source changes to update the standalone HTML.
 
